@@ -62,8 +62,8 @@ jobs:
       # workaround for ort 2.0.0-rc.13: https://github.com/pykeio/ort/releases#release-v2.0.0-rc.14
       - name: Setup Rust toolchain 1.99
         run: |
-          rustup toolchain install 1.99.0 --profile minimal
-          rustup default 1.99.0
+          rustup toolchain install 1.99.1 --profile minimal
+          rustup default 1.99.1
 
       - name: Install Rust target
         run: rustup target add ${{ matrix.target }}
