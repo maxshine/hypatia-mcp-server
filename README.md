@@ -15,9 +15,9 @@ version number, so plugin `X.Y.Z` is built for and tested against server `X.Y.Z`
 
 | Component | Version | Version source |
 |---|---|---|
-| `hypatia-mcp-server` | 1.0.0 | [Cargo.toml](Cargo.toml); `hypatia-mcp-server --version` |
-| Codex plugin | 1.0.0 | [codex/hypatia-codex-mcp-plugin/plugin.json](codex/hypatia-codex-mcp-plugin/plugin.json) |
-| Claude Code plugin | 1.0.0 | [claude/hypatia-claude-mcp-plugin/.claude-plugin/plugin.json](claude/hypatia-claude-mcp-plugin/.claude-plugin/plugin.json) |
+| `hypatia-mcp-server` | 2.0.0 | [Cargo.toml](Cargo.toml); `hypatia-mcp-server --version` |
+| Codex plugin | 2.0.0 | [codex/hypatia-codex-mcp-plugin/plugin.json](codex/hypatia-codex-mcp-plugin/plugin.json) |
+| Claude Code plugin | 2.0.0 | [claude/hypatia-claude-mcp-plugin/.claude-plugin/plugin.json](claude/hypatia-claude-mcp-plugin/.claude-plugin/plugin.json) |
 
 When releasing, bump all three together.
 
