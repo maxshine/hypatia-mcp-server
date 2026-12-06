@@ -1,6 +1,6 @@
 # Hypatia Memory plugin for Claude Code
 
-**Version 1.0.0**, for [`hypatia-mcp-server`](../../README.md#version) 1.0.0. The plugin and the
+**Version 2.0.0**, for [`hypatia-mcp-server`](../../README.md#version) 2.0.0. The plugin and the
 server share one version number; use the plugin release that matches your server. Claude Code
 pins an installed plugin to the `version` in [plugin.json](.claude-plugin/plugin.json), so users
 get updates only when that number changes.
